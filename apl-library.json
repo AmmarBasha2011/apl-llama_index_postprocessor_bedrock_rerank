@@ -1,0 +1,20 @@
+{
+  "name": "llama_index_postprocessor_bedrock_rerank",
+  "package": "llama-index-postprocessor-bedrock-rerank",
+  "version": "1.0.0",
+  "title": "مكتبة llama_index_postprocessor_bedrock_rerank — مكتبة llama_index للغة APL للغة APL",
+  "description": "مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة llama_index.",
+  "entry": "llama_index_postprocessor_bedrock_rerank_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llama-index-postprocessor-bedrock-rerank"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llama_index_postprocessor_bedrock_rerank"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llama_index_postprocessor_bedrock_rerank"
+}
