@@ -2,7 +2,7 @@
   "name": "llama_index_postprocessor_bedrock_rerank",
   "package": "llama-index-postprocessor-bedrock-rerank",
   "version": "1.0.0",
-  "title": "مكتبة llama_index_postprocessor_bedrock_rerank — مكتبة llama_index للغة APL للغة APL",
+  "title": "مكتبة llama_index_postprocessor_bedrock_rerank للغة APL",
   "description": "مكتبة llama_index للغة APL. كلمات عربية للغة APL تلف حزمة llama_index.",
   "entry": "llama_index_postprocessor_bedrock_rerank_funcs.py",
   "license": "PSF-2.0",
